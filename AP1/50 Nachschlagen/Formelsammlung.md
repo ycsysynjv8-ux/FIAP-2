@@ -87,8 +87,9 @@ Maskenwerte: 128 · 192 · 224 · 240 · 248 · 252 · 254 · 255
 | HKZ-Satz | Handlungskosten / Wareneinsatz × 100 |
 | Rückwärtskalkulation | Bezugspreis = LVP netto / (1 + Gewinn) / (1 + HKZ) (ohne Kundenrabatt/-skonto) |
 | Deckungsbeitrag / Break-even-Menge | DB = Preis − variable Kosten · Break-even-Menge = Fixkosten ÷ DB |
-| Stundenverrechnungssatz (netto) | (Lohnkosten + Gemeinkostenzuschlag) ÷ verrechenbare Stunden + Gewinnzuschlag |
+| Stundenverrechnungssatz (netto) | (Jahreslohnkosten + Gemeinkosten) ÷ verrechenbare Stunden = Selbstkosten/h → + Gewinnzuschlag |
 | Gemeinkostenzuschlag | Gemeinkosten / Jahreslohnkosten × 100 |
+| Prozesskostensatz (lmi/lmn) | Umlagesatz = lmn ÷ Σ lmi · Prozesskostensatz = (lmi + umgelegte lmn) ÷ Kostentreibermenge |
 | Nutzwert | Σ (Gewicht × Punkte) |
 | Break-even (Kostenvergleich) | Kostenfunktionen gleichsetzen: Fix₁ + m × lfd₁ = Fix₂ + m × lfd₂ |
 | lineare AfA | Anschaffungskosten / Nutzungsdauer |

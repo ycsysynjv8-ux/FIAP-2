@@ -172,6 +172,7 @@ Maximale Ausfallzeit = Betriebszeit × (1 − Verfügbarkeit)
 > - SLA-Zeiten außerhalb der Servicezeit weiterzählen.
 > - Verfügbarkeit mit falscher Bezugszeit berechnen (24/7 vs. Servicezeit).
 > - PDCA-Phasen nur aufzählen statt am Beispiel anwenden.
+> - Bei **PDCA** in der **Do**-Phase direkt flächig ausrollen statt erst im Kleinen zu erproben (Standardisierung folgt erst in **Act**).
 
 ### Ergänzung: SOP
 Eine **SOP** (Standard Operating Procedure) ist eine standardisierte, dokumentierte Arbeitsanweisung für wiederkehrende Abläufe (z. B. Neuen Mitarbeiter einrichten, Störung eskalieren). Sie sichert gleichbleibende Qualität und erleichtert die Einarbeitung.
@@ -187,6 +188,7 @@ Eine **SOP** (Standard Operating Procedure) ist eine standardisierte, dokumentie
 - [[I3 Datensicherung]] – Wiederherstellungszeiten
 - [[I1 Informationssicherheit und IT-Grundschutz]] – Verfügbarkeit als Schutzziel
 - [[P4 Kommunikation und Kundenberatung]] – Gespräch mit dem Kunden
+- [[W6 Markt, Marketing und Kostenrechnung]] – Stundensatz und Prozesskostenrechnung (lmi/lmn) für IT-Services
 
 ## Zusammenfassung
 - ==🔴Incident (Störung, schnell beheben), Problem (Ursache)==, Service Request (Standard), Change (geplante Änderung).

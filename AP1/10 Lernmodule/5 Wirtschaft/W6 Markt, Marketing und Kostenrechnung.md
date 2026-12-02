@@ -7,7 +7,7 @@ dauer: 90
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: LF1 (Das Unternehmen und die eigene Rolle im Betrieb) · LF2 (Arbeitsplätze nach Kundenwunsch ausstatten)
+berufsschule: GiD · LF1 · LF2 LS2.4 (Stundenverrechnungssatz) · LF6 LS6.1 (Prozesskostenrechnung lmi/lmn)
 tags:
   - ap1/modul
   - ap1/wirtschaft
@@ -18,6 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Wirtschaft]]
 > **Dauer:** ca. 90 min · **Prüfungsrelevanz:** ★★☆ – eigene Cluster im Prüfungskatalog („Märkte und Bedarfe“, „Marketing“, „Wirtschaftlichkeit“); Rechenaufgaben zu Stundensatz, Deckungsbeitrag und Make-or-buy sind schnelle Punkte
 > **Voraussetzungen:** [[W1 Beschaffung und Kalkulation]]
+> **Berufsschule:** GiD LF1/LF2 LS2.4 (Kalkulation, Stundensatz) · LF6 LS6.1 (Prozesskostenrechnung lmi/lmn)
 
 ## Lernziele
 - [ ] Ich kann Marktformen, Bedarf und Nachfrage sowie Primär- und Sekundärforschung unterscheiden.
@@ -107,6 +108,8 @@ Ein Dienstleister muss mit seinen **verrechenbaren (produktiven) Stunden** alle 
 > Kosten je verrechenbarer Stunde = (58 000 + 26 000) ÷ 1 275 = **65,88 €** → + 15 % Gewinn = **75,76 €** → gerundet **76 € netto** je Stunde.
 
 **Zuschlagskalkulation** (Industrie/Handwerk): Materialeinzelkosten + Materialgemeinkosten (Zuschlag in %) + Fertigungslöhne + Fertigungsgemeinkosten = **Herstellkosten** + Verwaltungs- und Vertriebsgemeinkosten = **Selbstkosten** + Gewinn = Barverkaufspreis. Die Zuschlagssätze stammen aus dem **Betriebsabrechnungsbogen (BAB)**, der die Gemeinkosten auf die Kostenstellen verteilt. Für den Handel siehe die Handelskalkulation in [[W1 Beschaffung und Kalkulation]].
+
+**Prozesskostenrechnung (lmi/lmn):** Ordnet Gemeinkosten über Aktivitäten und **Kostentreiber** (z. B. Anzahl bearbeiteter Tickets) zu. **Leistungsmengeninduzierte (lmi)** Prozesse hängen von der Menge ab, **leistungsmengenneutrale (lmn)** (z. B. Leitung) nicht und werden über einen Umlagesatz (`lmn ÷ Σ lmi`) auf die lmi-Prozesse umgelegt: **Prozesskostensatz = (lmi + umgelegte lmn) ÷ Kostentreibermenge**.
 
 ## 5. Make-or-buy und Ausschreibung
 **Make-or-buy** – selbst erstellen (Eigenfertigung) oder einkaufen (Fremdbezug)?

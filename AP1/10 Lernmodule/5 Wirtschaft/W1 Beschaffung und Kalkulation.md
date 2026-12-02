@@ -162,7 +162,7 @@ Vom **Marktpreis** (was der Kunde zu zahlen bereit ist bzw. die Konkurrenz verla
 **Differenzkalkulation:** Bezugspreis und Verkaufspreis sind vorgegeben → Wie hoch ist der Gewinn? (Barverkaufspreis − Selbstkosten)
 
 ### Dienstleistungen kalkulieren
-Für Montage, Installation oder Support: **Stundenverrechnungssatz** = (Lohnkosten + Lohnnebenkosten + Gemeinkostenanteil + Gewinn) je produktiver Stunde. Beispiel-Personalkosten: Bruttolohn + Arbeitgeberanteile zur Sozialversicherung (ca. 20 %) + ggf. Urlaubsgeld, Weiterbildung.
+Für Montage, Installation oder Support: **Stundenverrechnungssatz** = (Lohnkosten + Lohnnebenkosten + Gemeinkostenanteil + Gewinn) je produktiver Stunde. Beispiel-Personalkosten: Bruttolohn + Arbeitgeberanteile zur Sozialversicherung (ca. 20 %) + ggf. Urlaubsgeld, Weiterbildung. Der **Gemeinkostenzuschlagssatz** berechnet sich aus **Gemeinkosten ÷ Jahreslohnkosten × 100**.
 
 ---
 

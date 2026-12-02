@@ -23,6 +23,7 @@ Kurzdefinitionen der wichtigsten AP2-Begriffe mit Link ins Modul. Grundbegriffe 
 | Container | Isolierte Anwendung, die sich den Host-Kernel teilt | [[FISI-1 Server, Virtualisierung und Container\|FISI-1]] |
 | Cron | Zeitplan unter Linux: Minute Stunde Tag Monat Wochentag | [[FISI-7 Programmierung und Skripte für Admins\|FISI-7]] |
 | D2D2T | Disk-to-Disk-to-Tape-Sicherung | [[FISI-4 Datensicherung, Archivierung und Notfallvorsorge\|FISI-4]] |
+| Data Dictionary (DD) | Metadatenspeicher für das Datenbankschema (Struktur, nicht Inhalte) | [[FISI-8 Datenbanken und Modellierung\|FISI-8]] |
 | Data Lake | Rohdatenspeicher für viele Quellen und Formate | [[FISI-8 Datenbanken und Modellierung\|FISI-8]] |
 | Deduplizierung | Gleiche Datenblöcke nur einmal speichern | [[FISI-3 Speicher und RAID planen\|FISI-3]] |
 | DHCP-Relay | Leitet DHCP-Broadcasts in andere Netze weiter | [[FISI-11 Switching, VLAN und Verkabelung\|FISI-11]] |
