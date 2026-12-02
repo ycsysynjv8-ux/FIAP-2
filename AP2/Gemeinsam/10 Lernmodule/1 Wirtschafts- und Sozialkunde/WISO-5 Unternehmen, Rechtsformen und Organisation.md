@@ -110,11 +110,13 @@ Maßgeblich ist zuerst der **Gesellschaftsvertrag**. Ohne Regelung gilt seit der
 
 ## 6. Prozesskostenrechnung (Vertiefung)
 
-Die **Prozesskostenrechnung** verteilt indirekte Kosten mithilfe von Aktivitäten und passenden **Kostentreibern**. Beispiel: Bei der Bearbeitung von Bestellungen kann die Anzahl der Bestellvorgänge ein Kostentreiber sein. Der Prozesskostensatz ergibt sich aus den Prozesskosten geteilt durch die Menge des Kostentreibers:
+Die **Prozesskostenrechnung** verteilt indirekte Kosten mithilfe von Aktivitäten und passenden **Kostentreibern**. Dabei unterscheidet man **leistungsmengeninduzierte (lmi)** Prozesse (mengenabhängig, z. B. Anzahl bearbeiteter Service-Tickets/Bestellungen) und **leistungsmengenneutrale (lmn)** Prozesse (mengenunabhängig, z. B. Abteilungsleitung – sie werden über einen Umlagesatz anteilig auf die lmi-Prozesse umgelegt):
 
 ```text
-Prozesskostensatz = Prozesskosten ÷ Kostentreibermenge
-zugerechnete Prozesskosten = Prozesskostensatz × Kostentreibermenge des Produkts
+Umlagesatz lmi (%)          = (lmn-Kosten ÷ Summe Prozesskosten lmi) × 100
+Gesamtprozesskosten         = Prozesskosten lmi + umgelegte Prozesskosten lmn
+Prozesskostensatz           = Gesamtprozesskosten ÷ Kostentreibermenge
+zugerechnete Prozesskosten  = Prozesskostensatz × Kostentreibermenge des Produkts
 ```
 
 Der Kostentreiber soll den tatsächlichen Aufwand möglichst gut abbilden. Die bloße Zahl verkaufter Produkte wäre für einen Prozess mit stark unterschiedlichem Bearbeitungsaufwand ungeeignet, wenn zum Beispiel manche Aufträge viele manuelle Prüfungen erfordern. Die Zuordnung ist eine Kalkulationshilfe; das gewählte Modell und seine Annahmen müssen dokumentiert werden.

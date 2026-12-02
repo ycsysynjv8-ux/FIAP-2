@@ -77,7 +77,7 @@ Maskenwerte: 128 · 192 · 224 · 240 · 248 · 252 · 254 · 255
 | Brute-Force-Dauer | Kombinationen / Versuche pro Sekunde |
 | Risiko | Eintrittswahrscheinlichkeit × Schadenshöhe |
 
-## Wirtschaft → [[W1 Beschaffung und Kalkulation]] · [[W2 Nutzwertanalyse und Entscheidungen]] · [[W3 Investition und Finanzierung]]
+## Wirtschaft → [[W1 Beschaffung und Kalkulation]] · [[W2 Nutzwertanalyse und Entscheidungen]] · [[W3 Investition und Finanzierung]] · [[W6 Markt, Marketing und Kostenrechnung]]
 | Größe | Formel |
 |---|---|
 | Bezugskalkulation | LEP − Rabatt = ZEP − Skonto = BEP + Bezugskosten = **Bezugspreis** |
@@ -86,8 +86,11 @@ Maskenwerte: 128 · 192 · 224 · 240 · 248 · 252 · 254 · 255
 | Vorwärtskalkulation | Bezugspreis + HKZ = Selbstkosten + Gewinn = BVP → ZVP = BVP / (1 − Skonto) → LVP = ZVP / (1 − Rabatt) → × 1,19 |
 | HKZ-Satz | Handlungskosten / Wareneinsatz × 100 |
 | Rückwärtskalkulation | Bezugspreis = LVP netto / (1 + Gewinn) / (1 + HKZ) (ohne Kundenrabatt/-skonto) |
+| Deckungsbeitrag / Break-even-Menge | DB = Preis − variable Kosten · Break-even-Menge = Fixkosten ÷ DB |
+| Stundenverrechnungssatz (netto) | (Lohnkosten + Gemeinkostenzuschlag) ÷ verrechenbare Stunden + Gewinnzuschlag |
+| Gemeinkostenzuschlag | Gemeinkosten / Jahreslohnkosten × 100 |
 | Nutzwert | Σ (Gewicht × Punkte) |
-| Break-even | Kostenfunktionen gleichsetzen: Fix₁ + m × lfd₁ = Fix₂ + m × lfd₂ |
+| Break-even (Kostenvergleich) | Kostenfunktionen gleichsetzen: Fix₁ + m × lfd₁ = Fix₂ + m × lfd₂ |
 | lineare AfA | Anschaffungskosten / Nutzungsdauer |
 | Restbuchwert | AK − Jahre × AfA |
 | Amortisationszeit | Investition / jährliche Einsparung |

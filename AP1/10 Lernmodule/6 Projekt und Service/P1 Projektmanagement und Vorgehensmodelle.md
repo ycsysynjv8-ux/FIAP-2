@@ -7,7 +7,7 @@ dauer: 120
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: SuD · LF5 LS5.3 (Wasserfall, Scrum, Lastenheft) · Evp-CPS LF7 (Handlungszyklus)
+berufsschule: GiD · LF6 LS6.2 (Projektmanagement, DIN 69901, SMART+, Lasten-/Pflichtenheft, Risikoanalyse, Kostenplanung, Project Canvas) · SuD · LF5 LS5.3 (Wasserfall, Scrum, Lastenheft) · Evp-CPS · LF7 LS7.1 (Handlungszyklus, Lasten-/Pflichtenheft)
 tags:
   - ap1/modul
   - ap1/projekt
@@ -18,7 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Projekt und Service]]
 > **Dauer:** ca. 2 h · **Prüfungsrelevanz:** ★★★ – das AP1-Szenario ist fast immer ein kleines IT-Projekt
 > **Voraussetzungen:** keine · **Danach:** [[P2 Netzplan und Zeitplanung]]
-> **Berufsschule:** SuD LF5 LS5.3 (Wasserfallmodell vs. Scrum, Lastenheft) · Evp-CPS LF7 (vollständige Handlung)
+> **Berufsschule:** GiD LF6 LS6.2 (Projektmanagement komplett) · SuD LF5 LS5.3 (Wasserfallmodell vs. Scrum, Lastenheft) · Evp-CPS LF7 LS7.1 (vollständige Handlung, Lasten-/Pflichtenheft)
 
 ## Lernziele
 - [ ] Ich kann Merkmale eines Projekts nennen und das magische Dreieck erklären.
@@ -50,13 +50,16 @@ Ein Vorhaben mit den Merkmalen (DIN 69901):
 **Leistung/Qualität – Zeit – Kosten** hängen voneinander ab: Soll mehr Qualität in derselben Zeit geliefert werden, steigen die Kosten; wird das Budget gekürzt, leidet Zeit oder Umfang. Ein Projekt muss hier bewusst Prioritäten setzen.
 
 ### SMART-Ziele
+In der Berufsschule oft als **SMART+** (mit dem Zusatz **lösungsneutral**):
+
 | | Bedeutung | schlecht | gut |
 |---|---|---|---|
 | **S**pezifisch | konkret, eindeutig | „bessere IT“ | „alle 40 Arbeitsplätze der Verwaltung auf Windows 11 umstellen“ |
 | **M**essbar | überprüfbar | „schneller“ | „Anmeldezeit unter 30 Sekunden“ |
-| **A**ttraktiv/akzeptiert | von Beteiligten getragen | | mit der Abteilung abgestimmt |
+| **A**ttraktiv/akzeptiert/ausführbar | von Beteiligten getragen | | mit der Abteilung abgestimmt |
 | **R**ealistisch | erreichbar | „in 2 Tagen“ | „mit 2 Technikern in 3 Wochen“ |
 | **T**erminiert | fester Termin | „bald“ | „bis 31.03.“ |
+| **+** lösungsneutral | gibt das **Ziel** vor, nimmt keinen Lösungsweg vorweg | „Backup auf Bandlaufwerk X“ | „Wiederherstellung innerhalb von 4 Stunden sichern“ |
 
 ---
 
@@ -64,9 +67,12 @@ Ein Vorhaben mit den Merkmalen (DIN 69901):
 | | **Lastenheft** | **Pflichtenheft** |
 |---|---|---|
 | erstellt von | **Auftraggeber** (Kunde) | **Auftragnehmer** (Dienstleister) |
-| beschreibt | **WAS** und **WOFÜR** – Anforderungen aus Kundensicht | **WIE** und **WOMIT** – konkrete Umsetzung |
-| Inhalt | Ist-Zustand, Soll-Zustand, **Muss-/Soll-/Kann-Kriterien**, Rahmenbedingungen, Abnahmekriterien | Lösungskonzept, Technik, Zeitplan, Kosten, Tests, Abnahmeverfahren |
-| Zeitpunkt | Grundlage für Anfrage/Ausschreibung | nach Auftragsvergabe, Grundlage für Umsetzung und **Abnahme** |
+| beschreibt | **WAS** und **WOFÜR** – Anforderungen aus Kundensicht (Wunschkatalog) | **WIE** und **WOMIT** – konkrete technische Umsetzung |
+| Normen | DIN 69901-5 / VDI/VDE 3694 | DIN 69901-5 / VDI/VDE 3694 |
+| Inhalt | Ist-Zustand, Soll-Zustand, **Muss-/Wunsch-/Abgrenzungskriterien** (bzw. Muss/Soll/Kann), Rahmenbedingungen, Abnahmekriterien | Lösungskonzept, Technik, Zeitplan, Kosten, Tests, Abnahmeverfahren |
+| Zeitpunkt & Verbindlichkeit | Grundlage für Anfrage/Ausschreibung | nach Auftragsvergabe, vom Auftraggeber **geprüft und freigegeben** → **juristische Vertragsgrundlage** für Umsetzung und **Abnahme** (insbesondere beim Werkvertrag) |
+
+**Zielbestimmung:** **Musskriterien** (zwingend zu erfüllen) · **Wunschkriterien** (möglichst umsetzen) · **Abgrenzungskriterien** (was bewusst **nicht** zum Projektumfang gehört – schützt vor späterem Streit).
 
 **Anforderungen erheben:** Interviews, Beobachtung, Thinking-Aloud (Nutzer denkt laut bei der Arbeit), Fragebögen, Dokumentenanalyse, Workshops. **Funktionale** Anforderungen (was das System tun soll) vs. **nicht-funktionale** (Leistung, Sicherheit, Bedienbarkeit, Datenschutz).
 
@@ -74,12 +80,15 @@ Ein Vorhaben mit den Merkmalen (DIN 69901):
 
 ## 3. Phasen und Planung
 
-### Klassische Projektphasen
-1. **Initialisierung:** Idee, Auftrag, Ziele, Machbarkeit
-2. **Definition:** Anforderungen (Lastenheft), Projektauftrag, Organisation
-3. **Planung:** Aufgaben, Termine, Ressourcen, Kosten, Risiken
-4. **Durchführung/Steuerung:** Umsetzung, **Soll-Ist-Vergleich**, Gegensteuern
-5. **Abschluss:** **Abnahme** (Abnahmeprotokoll), Übergabe, Dokumentation, Lessons Learned
+### Klassische Projektphasen (Vier-/Fünf-Phasen-Modell)
+1. **Initialisierung** *(oft Teil der Definition)*: Idee, Auftrag, Ziele, Machbarkeit
+2. **Definition:** *Ob* machbar? Anforderungen (**Lastenheft → Pflichtenheft**), Projektauftrag, Organisation, erste Risikoanalyse
+3. **Planung:** *Wie?* Aufgaben (PSP), Termine (Netzplan/Gantt), Ressourcen, Kosten, Risikoanalyse
+4. **Realisierung / Durchführung & Steuerung:** Umsetzung, **Soll-Ist-Vergleich**, Gegensteuern, Statusberichte
+5. **Abschluss:** **Abnahme** (Abnahmeprotokoll), Übergabe, Dokumentation, Evaluation / Lessons Learned
+
+> [!tip] Vier-Phasen-Modell ≠ Wasserfallmodell
+> Beide werden oft als Treppe gezeichnet, gliedern aber Unterschiedliches: Das **Vier-Phasen-Modell** ist ein **Projektphasenmodell** zur Steuerung des gesamten Projekts (mit Meilensteinen/Go-No-Go-Entscheidungen für jede Projektart). Das **Wasserfallmodell** ist ein **Vorgehensmodell** zur Herstellung des Produkts (z. B. Software) und läuft inhaltlich *innerhalb* der Realisierungsphase ab.
 
 Die **vollständige Handlung** aus der Berufsschule passt dazu: **Informieren → Planen → Entscheiden → Ausführen → Kontrollieren → Bewerten**.
 
@@ -92,7 +101,8 @@ Die **vollständige Handlung** aus der Berufsschule passt dazu: **Informieren �
 | **Netzplan** | Abhängigkeiten, frühest/spätest mögliche Termine, **Puffer**, **kritischer Pfad** → [[P2 Netzplan und Zeitplanung]] |
 | **Meilenstein** | Ereignis **ohne Dauer**, markiert einen wichtigen Zwischenstand (z. B. „Hardware geliefert“) – Prüfpunkt |
 | **Ressourcenplan** | wer arbeitet wann woran, Engpässe erkennen |
-| **Kostenplan** | Budget je Arbeitspaket |
+| **Kostenplan** | **Kostenschätzung** auf Basis des PSP: `Σ (Arbeitspaket: Dauer × Stundensatz) + Fremdleistungen + Material/Lizenzen = Selbstkosten`; `+ Gewinn = Projektgesamtkosten` |
+| **Project Canvas** | kompakte Projektübersicht auf einer Seite (Ziel, Rahmen/Abgrenzung, Meilensteine, Erfolgskriterien, Team, Stakeholder, Ressourcen, Risiken) |
 
 ```mermaid
 gantt
@@ -114,7 +124,8 @@ gantt
 ### Stakeholder und Risiken
 **Stakeholder** = alle, die vom Projekt betroffen sind oder es beeinflussen (Geschäftsführung, Nutzer, Betriebsrat, Datenschutzbeauftragter, Lieferanten, Kunden). **Stakeholderanalyse:** Interesse und Einfluss bewerten → Einbindung/Kommunikation planen (z. B. Betriebsrat bei Überwachungsfunktionen einbinden).
 
-**Risikoanalyse:** Risiken sammeln → **Eintrittswahrscheinlichkeit × Auswirkung** bewerten → Gegenmaßnahmen (vorbeugend und im Eintrittsfall), Verantwortliche festlegen.
+**Risikoanalyse (6 Schritte):** Risiken **identifizieren** → **Ursachen** klären → **Schadensausmaß** schätzen → **Eintrittswahrscheinlichkeit** schätzen → **bewerten** (Risikomatrix: **Schadenshöhe × Eintrittswahrscheinlichkeit**) → **Maßnahmen** und Verantwortliche festlegen.
+**Maßnahmenarten:** **vermeiden** (Ursache ausschließen) · **vermindern** (Wahrscheinlichkeit senken) · **begrenzen** (Schaden eindämmen) · **abwälzen/übertragen** (z. B. Versicherung, Vertragsstrafe) · **überwachen/akzeptieren**.
 
 | Risiko | W | A | Maßnahme |
 |---|---|---|---|
@@ -127,7 +138,7 @@ gantt
 ## 4. Vorgehensmodelle
 
 ### Wasserfallmodell
-Phasen **nacheinander**, jede Phase wird abgeschlossen, bevor die nächste beginnt (Analyse → Spezifikation/Lastenheft → Entwurf → Realisierung und Test → Übergabe/Betrieb).
+Phasen **nacheinander**, jede Phase wird mit einem Ergebnisdokument abgeschlossen, bevor die nächste beginnt (Analysieren → Spezifizieren/Lastenheft → Entwerfen → Realisieren und Testen → Übergeben und Nutzen). Das **erweiterte Wasserfallmodell** erlaubt den Rücksprung in die **unmittelbar vorhergehende Phase**, bleibt aber ein **lineares** (kein iteratives) Modell.
 - **Vorteile:** klare Struktur, gut planbar, Meilensteine, gute Dokumentation
 - **Nachteile:** unflexibel bei Änderungen, Fehler aus frühen Phasen fallen spät auf, Kunde sieht Ergebnis erst am Ende
 - **passt, wenn:** Anforderungen klar und stabil sind (z. B. Netzwerkverkabelung, Hardware-Rollout)
@@ -186,8 +197,8 @@ Visualisierung des Arbeitsflusses auf einem **Board** (Spalten z. B. *To Do – 
 > - Scrum-Rollen verwechseln: Der **Product Owner** priorisiert, der **Scrum Master** ist kein Projektleiter.
 > - Agil als „ohne Planung“ darstellen.
 
-### Ergänzung: Spiralmodell
-Mehrere Umläufe mit **Zielfestlegung → Risikoanalyse → Entwicklung/Test → Planung des nächsten Umlaufs**. Besonders für große, riskante Projekte; im Gegensatz zum sequenziellen Wasserfallmodell wird das Risiko in jedem Umlauf neu bewertet.
+### Ergänzung: Spiralmodell (Boehm)
+Iteratives, risikogetriebenes Modell in mehreren Windungen mit je vier Quadranten: **1. Ziele, Alternativen & Rahmenbedingungen festlegen → 2. Risiken analysieren und reduzieren (Prototyp) → 3. Entwickeln und verifizieren → 4. Review mit Auftraggeber (Go/No-Go) und Planung des nächsten Umlaufs**. Darstellung: **Radius = kumulierte Kosten**, **Winkel = Fortschritt im Zyklus**. Besonders für große, riskante Projekte; hoher Management- und Dokumentationsaufwand.
 
 ### Ergänzung: Probleme analysieren und Lösungsalternativen bewerten
 Vorgehen: **Problem beschreiben → Alternativen entwickeln → bewerten** (z. B. Nutzwertanalyse, Kosten, Termin, Risiko) **→ entscheiden → umsetzen und kontrollieren** (Soll-Ist-Vergleich). Ohne klar beschriebenes Problem sind Alternativen nicht vergleichbar.

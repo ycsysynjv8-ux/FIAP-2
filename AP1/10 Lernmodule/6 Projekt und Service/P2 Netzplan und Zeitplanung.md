@@ -7,7 +7,7 @@ dauer: 90
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: (Projektplanung – wird in der AP1 regelmäßig gerechnet)
+berufsschule: GiD · LF6 LS6.2 (Netzplantechnik: Strukturanalyse, Zeitanalyse, Puffer, kritischer Weg)
 tags:
   - ap1/modul
   - ap1/projekt
@@ -18,6 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Projekt und Service]]
 > **Dauer:** ca. 90 min (plus Training) · **Prüfungsrelevanz:** ★★★ – Netzplan vervollständigen, kritischen Pfad und Puffer bestimmen
 > **Voraussetzungen:** [[P1 Projektmanagement und Vorgehensmodelle]]
+> **Berufsschule:** GiD LF6 LS6.2 (Netzplantechnik – Strukturanalyse & Zeitanalyse)
 
 ## Lernziele
 - [ ] Ich kann aus einer Vorgangsliste einen Vorgangsknoten-Netzplan erstellen.
@@ -48,6 +49,10 @@ Jeder Vorgang ist ein Kasten mit sieben Werten. Eine übliche Darstellung (die P
 | **FP** | freier Puffer (steht manchmal zusätzlich im Knoten) |
 
 Die Pfeile zwischen den Knoten zeigen die **Abhängigkeiten** (Normalfolge: Nachfolger beginnt, wenn Vorgänger endet).
+
+**Zwei Schritte der Netzplantechnik:**
+1. **Strukturanalyse:** Vorgangsliste mit Abhängigkeiten aufstellen und Netzplan ohne Zeitwerte zeichnen (Regeln: mehrere Vorgänger/Nachfolger erlaubt, **keine Schleifen**, durchgehender Weg von Start bis Ziel).
+2. **Zeitanalyse:** Vorwärts- und Rückwärtsrechnung, Puffer und kritischen Pfad bestimmen.
 
 ## 2. Rechenregeln
 **Vorwärtsrechnung** (von links nach rechts, frühe Termine):

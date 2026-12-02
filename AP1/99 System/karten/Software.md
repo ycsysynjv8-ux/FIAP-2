@@ -89,7 +89,8 @@ Wie setzt du eine n:m-Beziehung in Tabellen um?::Mit einer Zwischentabelle, die 
 Was ist der Unterschied zwischen Primär- und Fremdschlüssel?::Primärschlüssel identifiziert jede Zeile eindeutig · Fremdschlüssel verweist auf den Primärschlüssel einer anderen Tabelle
 Welche Anomalien entstehen durch Redundanz?::Änderungs-, Einfüge- und Löschanomalie
 Was verlangt die 1. Normalform?::Jede Zelle enthält nur einen atomaren Wert, keine Wiederholungsgruppen
-Welche Aufgaben hat ein Datenbankmanagementsystem?::Datenintegrität, Mehrbenutzerbetrieb mit Transaktionen, Zugriffsschutz, Sicherung und Wiederherstellung, Abfragesprache SQL
+Welche Aufgaben hat ein Datenbankmanagementsystem?::Datenintegrität, Mehrbenutzerbetrieb (Transaktionsmanager), Zugriffsschutz, Sicherung/Wiederanlauf (Recovery-Manager), Datenunabhängigkeit, Abfragesprache, Sichten (Views)
+Was enthält das Data Dictionary (DD) eines Datenbanksystems?::Die Metadaten bzw. das Datenbankschema – es beschreibt die Struktur der Daten (Tabellen, Datentypen, Schlüssel), nicht die Inhalte selbst
 Was zeigt ein UML-Anwendungsfalldiagramm – und was nicht?::Wer (Akteur) welche Funktionen des Systems nutzt – keine Reihenfolge und keine Technik
 Was ist der Unterschied zwischen «include» und «extend»?::«include»: immer mit ausgeführt, Pfeil zum eingebundenen Fall · «extend»: optional, Pfeil zum Basisfall
 Wie stellst du im Aktivitätsdiagramm Entscheidung und Parallelität dar?::Entscheidung: Raute mit [Bedingungen] an den Kanten · Parallelität: Gabelungs- und Vereinigungsbalken
@@ -119,4 +120,5 @@ Was ist der Unterschied zwischen Top-down und Bottom-up?::Top-down zerlegt die G
 Welche UML-Diagramme zeigen statische und welche dynamische Sicht?::Statisch: Klassen- und Objektdiagramm · dynamisch: Aktivitäts-, Sequenz- und Zustandsdiagramm
 Wofür nutzt man den Datentyp BLOB?::Für Binärdaten wie Fotos, PDFs oder Audio in einer Datenbank
 Was bewirkt ON DELETE CASCADE?::Beim Löschen des Datensatzes werden abhängige Datensätze (z. B. Aufträge) automatisch mit gelöscht
-Was kennzeichnet Industrie 4.0?::Vernetzung von Maschinen, Sensoren und Software mit Datenaustausch in Echtzeit (CPS, IoT, vorausschauende Wartung)
+Was kennzeichnet Industrie 4.0?::Vernetzung von Maschinen, Sensoren und Software mit Datenaustausch in Echtzeit (CPS, IoT, Smart Factory, vorausschauende Wartung)
+Welche Ebenen hat die klassische Automatisierungspyramide von oben nach unten?::ERP (Unternehmensleitebene) → MES (Betriebsleitebene) → SCADA (Prozessleitebene) → Steuerung (SPS/Feldbus) → Feldebene (Sensoren/Aktoren)

@@ -140,7 +140,8 @@ Was bedeutet Datenminimierung?::Nur die für den Zweck nötigen personenbezogene
 Welche Anforderungen gelten für eine wirksame Einwilligung?::Freiwillig, informiert, für einen bestimmten Zweck, eindeutig (aktive Handlung), jederzeit widerrufbar
 Was ist Code-Signing?::Signieren von Software, damit Nutzer Herkunft und Unverändertheit prüfen können
 Wie funktioniert Kerberos?::Key Distribution Center stellt zeitlich begrenzte Tickets aus (Ticket Granting Ticket, Servicetickets) – Single Sign-on ohne erneute Passwortübertragung; Uhren müssen synchron sein
-Was ist Open Data?::Daten, die unter einer offenen Lizenz zur Weiterverwendung bereitgestellt werden; Lizenzbedingungen und erforderliche Namensnennung beachten
+Was ist Open Data?::Nicht personenbezogene Daten unter freier Lizenz (z. B. CC0 / Datenlizenz Deutschland), in maschinenlesbaren Formaten und mit Metadaten (DCAT-AP.de)
+Welche Regeln gelten für gültiges JSON?::Schlüssel und Strings in doppelten Anführungszeichen, keine Kommentare, Dezimalpunkt statt Komma, kein abschließendes Komma, Booleans ohne Anführungszeichen
 Welche fünf Stufen umfasst das Linked-Open-Data-Sterne-Modell?::Offene Lizenz · strukturierte Daten · offenes Format · HTTP-URIs · Verknüpfungen zu anderen Datensätzen
 Warum reichen Namen als Schlüssel für ein Record Linkage oft nicht?::Schreibvarianten oder Namensgleichheit können zu falschen Zuordnungen führen; stabile IDs und dokumentierte Zuordnungsregeln nutzen
 

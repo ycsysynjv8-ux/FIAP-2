@@ -7,7 +7,7 @@ dauer: 120
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: GiD · LF6 LS6.1 (Ticketsystem, Support-Level, SLA, Eisenhower) – 2. Lehrjahr
+berufsschule: GiD · LF6 LS6.1 (Ticketsystem, Support-Level, SLA, Severity Level, Eisenhower, Prozesskostenrechnung lmi/lmn)
 tags:
   - ap1/modul
   - ap1/projekt
@@ -18,7 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Projekt und Service]]
 > **Dauer:** ca. 2 h · **Prüfungsrelevanz:** ★★☆ – Ticketsystem, Support-Level, SLA, Priorisierung, PDCA
 > **Voraussetzungen:** [[P1 Projektmanagement und Vorgehensmodelle]]
-> **Berufsschule:** GiD LF6 LS6.1 (IT-Service im Unternehmen – im 2. Lehrjahr)
+> **Berufsschule:** GiD LF6 LS6.1 (IT-Service im Unternehmen, Ticketsystem, SLA, Prozesskostenrechnung)
 
 ## Lernziele
 - [ ] Ich kann Incident, Problem, Service Request und Change unterscheiden.
@@ -109,13 +109,15 @@ Ein **SLA** ist eine Vereinbarung zwischen Dienstleister und Kunde über **messb
 | Inhalt | Bedeutung |
 |---|---|
 | **Servicezeit** | wann der Support erreichbar ist (z. B. Mo–Fr 8–17 Uhr) |
-| **Reaktionszeit** | Zeit bis zur ersten qualifizierten Bearbeitung |
-| **Wiederherstellungszeit / Lösungszeit** | Zeit bis zur Wiederherstellung des Services |
+| **Entgegennahmezeit** | Zeitspanne, in der eingehende Störungsmeldungen angenommen und erfasst werden |
+| **Reaktionszeit** | Zeit von der Entgegennahme bis zur ersten qualifizierten Bearbeitung |
+| **Vororteinsatzzeit** | Zeit von der Weiterleitung bis zum vereinbarten Vor-Ort-Termin |
+| **Wiederherstellungszeit / Lösungszeit** | Zeit von der Störungsmeldung bis zur Wiederinbetriebnahme des Services |
 | **Verfügbarkeit** | zugesicherter Prozentsatz, z. B. 99,5 % |
-| **Prioritäten/Schweregrade** | Einteilung von Störungen mit jeweils eigenen Zeiten |
+| **Prioritäten / Severity Level** | Einteilung von Störungen (z. B. Level 1 kritisch bis Level 4 gering) mit jeweils eigenen Zeiten und Erfüllungsgraden |
 | **Eskalation, Ansprechpartner** | wer wann informiert wird |
 | **Reporting** | regelmäßige Berichte über Kennzahlen |
-| **Vertragsstrafen/Gutschriften** | bei Nichteinhaltung (Bonus-Malus) |
+| **Vertragsstrafen/Gutschriften** | gestaffelte Gutschrift bei Nichteinhaltung (Bonus-Malus, meist gedeckelt auf die Monatsgebühr) |
 
 > [!example] Beispiel-SLA (fiktiv)
 > | Priorität | Reaktionszeit | Wiederherstellung |

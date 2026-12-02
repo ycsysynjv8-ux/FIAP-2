@@ -7,7 +7,7 @@ dauer: 75
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: neu im Prüfungskatalog 2025 – im Unterricht oft noch nicht behandelt
+berufsschule: Evp-CPS · LF7 LS7.1 (Industrie 4.0, IoT, CPS, Automatisierungspyramide) · KI neu im Prüfungskatalog 2025
 tags:
   - ap1/modul
   - ap1/software
@@ -18,6 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Software]]
 > **Dauer:** ca. 75 min · **Prüfungsrelevanz:** ★★★ – KI ist seit dem Prüfungskatalog 2025 enthalten und kam in der ersten Prüfung danach gleich mit einer großen Aufgabe vor (Einsatzszenarien, Chatbot-Vor- und -Nachteile, Bedenken der Mitarbeitenden, Kosten)
 > **Voraussetzungen:** [[S6 Software beschaffen und lizenzieren]], [[I2 Datenschutz]]
+> **Berufsschule:** Evp-CPS LF7 LS7.1 (Industrie 4.0, IoT, CPS, Automatisierungspyramide) · KI neu im Katalog 2025
 
 ## Lernziele
 - [ ] Ich kann erklären, was künstliche Intelligenz, maschinelles Lernen und generative KI sind.
@@ -118,8 +119,9 @@ Abrechnung meist **pro Nutzer und Monat** (Lizenz/Abo) oder **nutzungsabhängig*
 > - Bei der Kostenberechnung Grundgebühr oder Nutzerzahl vergessen, netto und brutto mischen.
 > - ERP und CRM verwechseln (ERP = alle Prozesse, CRM = Kundenbeziehung).
 
-### Ergänzung: Industrie 4.0 und Social Media im Betrieb
-- **Industrie 4.0:** Vernetzung von Maschinen, Sensoren und Software, sodass Produktionsdaten in Echtzeit ausgetauscht und ausgewertet werden (cyber-physische Systeme, IoT, vorausschauende Wartung).
+### Ergänzung: Industrie 4.0, CPS und Social Media im Betrieb
+- **Industrie 4.0:** 4. Stufe nach Mechanisierung (1.0, Dampfmaschine), Massenproduktion (2.0, Elektrifizierung) und Automatisierung (3.0, Elektronik/IT). Kern sind **cyber-physische Systeme (CPS)**: vernetzte Prozessoren, die per **Sensorik** Messwerte aus der Umwelt erfassen, über **Kommunikation** austauschen und per **Aktorik** auf die physische Welt zurückwirken (Regelkreis). Im Produktionsumfeld spricht man von **CPPS**, **IIoT** (Industrial IoT) und **Smart Factory** (selbstorganisierende Fertigung, vorausschauende Wartung).
+- **Automatisierungspyramide:** klassisch streng hierarchisch von oben nach unten: **ERP** (Unternehmensleitebene) → **MES** (Betriebsleitebene) → **SCADA** (Prozessleitebene) → **Steuerungsebene** (SPS/CNC/IPC, Feldbus wie Modbus, Profibus, EtherCAT) → **Feldebene** (Sensoren/Aktoren). CPS lösen diese starre Hierarchie zugunsten direkter horizontaler und vertikaler Vernetzung auf.
 - **Social-Media-Systeme** dienen Marketing, Recruiting und Kundendialog. Risiken: Datenschutz, Imageschaden, Social Engineering. Äußerungen über den Arbeitgeber oder interne Informationen im Netz können arbeitsrechtliche Folgen haben (Abmahnung, Kündigung). Gegenmaßnahme: **Social-Media-Richtlinie** und Schulung.
 
 ### Ergänzung: Technologietrends und ihre Auswirkungen

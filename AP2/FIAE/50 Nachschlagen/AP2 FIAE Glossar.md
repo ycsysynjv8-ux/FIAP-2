@@ -20,6 +20,8 @@ Kurzdefinitionen der wichtigsten AP2-Begriffe mit Link ins Modul. Grundbegriffe 
 | CI/CD | Automatisiertes Bauen, Testen und Ausliefern | [[FIAE-7 Schnittstellen, Web und Architektur\|FIAE-7]] |
 | CRUD | Create, Read, Update, Delete | [[FIAE-7 Schnittstellen, Web und Architektur\|FIAE-7]] |
 | CSRF | Fremde Seite löst Aktionen eines angemeldeten Nutzers aus | [[FIAE-8 Sicherheit in der Softwareentwicklung\|FIAE-8]] |
+| Data Dictionary (DD) | Metadatenspeicher für das Datenbankschema (Struktur, nicht Inhalte) | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
+| DCAT-AP.de | Deutscher Metadaten-Standard für Open-Data-Portale | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
 | DCL / DDL / DML | Rechte / Struktur / Daten in SQL | [[FIAE-12 SQL für Entwickler\|FIAE-12]] |
 | Dynamische Bindung | Methode des tatsächlichen Objekttyps wird zur Laufzeit gewählt | [[FIAE-10 Objektorientierte Programmierung umsetzen\|FIAE-10]] |
 | Factory Method | Erzeugungsmuster, Unterklassen bestimmen die erzeugte Klasse | [[FIAE-4 Objektorientierter Entwurf und Entwurfsmuster\|FIAE-4]] |
@@ -47,9 +49,11 @@ Kurzdefinitionen der wichtigsten AP2-Begriffe mit Link ins Modul. Grundbegriffe 
 | Normalform (1.–3.) | Regeln gegen Redundanz und Anomalien | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
 | NoSQL | Nicht-relationale Datenbanken (Key-Value, Dokument, Spalte, Graph) | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
 | Observer | Beobachter werden bei Zustandsänderung benachrichtigt | [[FIAE-4 Objektorientierter Entwurf und Entwurfsmuster\|FIAE-4]] |
+| Open Data | Öffentlich bereitgestellte, frei lizenzierte, maschinenlesbare Daten mit Metadaten (5-Sterne-Modell) | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
 | Polymorphie | Gleicher Aufruf, typabhängiges Verhalten | [[FIAE-10 Objektorientierte Programmierung umsetzen\|FIAE-10]] |
 | Prepared Statement | Parametrisierte SQL-Anweisung gegen Injection | [[FIAE-8 Sicherheit in der Softwareentwicklung\|FIAE-8]] |
 | Privacy by Design / Default | Datenschutz im Entwurf / in den Voreinstellungen | [[FIAE-8 Sicherheit in der Softwareentwicklung\|FIAE-8]] |
+| Record Linkage | Verknüpfung derselben Entität über heterogene Datenquellen (CSV, XML, JSON) per Attribut-Mapping | [[FIAE-5 Datenmodellierung und Normalisierung\|FIAE-5]] |
 | Regressionstest | Wiederholung bestehender Tests nach Änderungen | [[FIAE-11 Testen und Qualitätssicherung\|FIAE-11]] |
 | REST | Zustandslose Ressourcen-Schnittstelle über HTTP | [[FIAE-7 Schnittstellen, Web und Architektur\|FIAE-7]] |
 | Salt | Zufallswert je Passwort vor dem Hashen | [[FIAE-8 Sicherheit in der Softwareentwicklung\|FIAE-8]] |
@@ -62,6 +66,7 @@ Kurzdefinitionen der wichtigsten AP2-Begriffe mit Link ins Modul. Grundbegriffe 
 | Trigger | Automatisch ausgeführter DB-Code bei Datenänderung | [[FIAE-12 SQL für Entwickler\|FIAE-12]] |
 | User Story | Anforderung aus Nutzersicht mit Nutzen | [[FIAE-2 Anforderungen und Use Cases\|FIAE-2]] |
 | WCAG | Richtlinien für barrierefreie Webinhalte | [[FIAE-6 Benutzeroberflächen, Barrierefreiheit und Usability\|FIAE-6]] |
+| Wohlgeformt / Gültig (XML) | Reine XML-Syntax korrekt (ohne Schema) / wohlgeformt plus konform zu DTD oder XSD | [[FIAE-7 Schnittstellen, Web und Architektur\|FIAE-7]] |
 | XSD | Schema zur Validierung von XML | [[FIAE-7 Schnittstellen, Web und Architektur\|FIAE-7]] |
 | XSS | Eingeschleustes Skript im Browser anderer Nutzer | [[FIAE-8 Sicherheit in der Softwareentwicklung\|FIAE-8]] |
 | Zweigüberdeckung (C1) | Jede Bedingung einmal wahr und einmal falsch | [[FIAE-11 Testen und Qualitätssicherung\|FIAE-11]] |

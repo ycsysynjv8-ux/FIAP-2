@@ -7,7 +7,7 @@ dauer: 120
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: Evp-CPS · LF7 (Linux/Raspberry Pi) – Grundlagen aus der Praxis im Betrieb
+berufsschule: Evp-CPS · LF7 LS7.1 (Linux/Raspberry Pi: Benutzer- und Gruppenverwaltung, Rechtekonzept nach Need-to-know)
 tags:
   - ap1/modul
   - ap1/software
@@ -18,6 +18,7 @@ tags:
 > **Bereich:** [[Übersicht Software]]
 > **Dauer:** ca. 2 h · **Prüfungsrelevanz:** ★★☆ – Installation planen, Dateisystem wählen, Rechte vergeben
 > **Voraussetzungen:** [[H1 PC-Komponenten und Arbeitsplatzgeräte]], [[S1 Zahlensysteme und Codierung]] (Oktal für Linux-Rechte)
+> **Berufsschule:** Evp-CPS LF7 LS7.1 (Linux/Raspberry Pi: Benutzer, Gruppen, `chmod`/`chown`, Need-to-know)
 
 ## Lernziele
 - [ ] Ich kann Aufgaben eines Betriebssystems nennen und Betriebssysteme für Einsatzzwecke auswählen.
@@ -166,6 +167,8 @@ Sicherheitsupdates zeitnah einspielen (Windows Update for Business, WSUS), vorhe
 | `grep fehler /var/log/syslog` | Zeilen mit einem Suchbegriff finden |
 | `find / -name "*.conf"` | Dateien suchen |
 | `chmod 750 skript.sh` · `chown max:it datei` | Rechte ändern · Besitzer und Gruppe ändern |
+| `groupadd it` · `useradd -m -G it max` · `usermod -aG it max` | Gruppe anlegen · Benutzer mit Home und Gruppe anlegen · Gruppe ergänzen (`-aG`, ohne `-a` werden bestehende Zusatzgruppen überschrieben!) |
+| `passwd max` · `chage -d 0 max` | Passwort setzen · Passwortwechsel beim nächsten Login erzwingen |
 | `ps aux` · `top` · `kill 1234` | Prozesse anzeigen · Auslastung live · Prozess beenden |
 | `sudo` | Befehl mit Administratorrechten ausführen |
 | `ip a` · `ping` · `ss -tulpen` | Netzwerkkonfiguration · Erreichbarkeit · offene Ports |

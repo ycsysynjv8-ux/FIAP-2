@@ -77,6 +77,7 @@ Jede Nachricht hat **vier Seiten** – der Sender spricht mit „vier Schnäbeln
 |---|---|---|---|
 | **offene Frage** (W-Frage) | viele Antwortmöglichkeiten | „Wofür möchten Sie das Gerät nutzen?“ | Bedarf ermitteln, Gespräch öffnen |
 | **geschlossene Frage** | Ja/Nein | „Ist das Gerät eingeschaltet?“ | Fakten prüfen, Fehlersuche |
+| **quasi-geschlossene Frage** | lässt praktisch nur eine sinnvolle Antwort zu | „Welches Betriebssystem nutzen Sie?“ | konkrete Einzelinformation erfragen |
 | **Alternativfrage** | zwei Optionen | „Lieber Notebook oder Desktop-PC?“ | Entscheidung herbeiführen |
 | **Bestätigungs-/Kontrollfrage** | Verständnis sichern | „Habe ich richtig verstanden, dass …?“ | Zusammenfassen, Missverständnisse vermeiden |
 | **Suggestivfrage** | legt die Antwort in den Mund | „Sie wollen doch sicher das beste Modell?“ | **vermeiden** (manipulativ) |
@@ -103,6 +104,13 @@ Blickkontakt/Zuwendung, ausreden lassen, **nachfragen**, **paraphrasieren** (mit
 | **Misstrauischer/Skeptiker** | zweifelt an Aussagen | Belege, Referenzen, Testmöglichkeit, Transparenz |
 | **Aggressiver/Verärgerter** | laut, vorwurfsvoll | ruhig bleiben, nicht persönlich nehmen, Emotion anerkennen, auf die Sachebene lenken |
 | **Sparsamer/Preisbewusster** | Fokus auf Preis | Wirtschaftlichkeit/Folgekosten (TCO) zeigen |
+
+**Vier-Felder-Modell der Kundentypen** (Achsen *offen ↔ reserviert* und *direkt ↔ indirekt*):
+
+| | **indirekt** | **direkt** |
+|---|---|---|
+| **offen** | **Beziehungstyp** – sucht Stabilität, Vertrauen wichtig → Geduld, langsames Tempo, Vertrauen aufbauen | **Unterhalter** – kontaktfreudig, spontan, hört schlecht zu → mitreißend auftreten, zuhören, anerkennen |
+| **reserviert** | **Buchhalter** – sachlich, skeptisch gegenüber „Verkaufs-Show“ → Fakten liefern, Zeit lassen, formell bleiben | **Inspektor** – selbstbewusst, ungeduldig, entscheidungsfreudig → schnell, präzise, faktenbasiert |
 
 ## 4. Umgang mit Beschwerden
 1. **Zuhören** und ausreden lassen, nicht unterbrechen

@@ -102,9 +102,11 @@ return response
 | **CSV** | Tabellen als Text, Trennzeichen – einfach, aber nicht genormt |
 | YAML | lesbar, Konfigurationen |
 
+**JSON-Syntaxregeln (häufige Prüfungsfallen):** Schlüssel und Strings stehen zwingend in `"doppelten Anführungszeichen"` (nicht `'...'` oder unquoted) · **keine Kommentare** · **Dezimalpunkt `.`** statt Komma (`3.5`, nicht `3,5`) · kein abschließendes Komma nach dem letzten Element · Booleans (`true`/`false`) und Zahlen ohne Anführungszeichen · als Root-Element ist sowohl ein Objekt `{ }` als auch ein Array `[ ]` zulässig.
+
 **XML: wohlgeformt vs. gültig (valide):**
-- **Wohlgeformt (*well-formed*):** Das XML-Dokument hält die allgemeinen **XML-Syntaxregeln** ein (genau ein Wurzelelement, alle Start-Tags werden korrekt geschlossen, Elemente sind sauber verschachtelt, Attributwerte stehen in Anführungszeichen).
-- **Gültig / valide (*valid*):** Das Dokument ist wohlgeformt **und** entspricht zusätzlich einem zugeordneten **Schema (XSD)** oder einer **DTD** (erlaubte Elementnamen, Reihenfolge, Pflichtfelder/Kardinalitäten, Datentypen).
+- **Wohlgeformt (*well-formed*):** Das XML-Dokument hält die allgemeinen **XML-Syntaxregeln** ein (genau ein Wurzelelement, alle Start-Tags werden korrekt geschlossen – z. B. `</kurs>` statt `<kurs>` –, Elemente sind sauber verschachtelt, Attributwerte stehen in Anführungszeichen). Braucht weder DTD noch XSD.
+- **Gültig / valide (*valid*):** Das Dokument ist wohlgeformt **und** entspricht zusätzlich einem zugeordneten **Schema (XSD)** oder einer **DTD** (nur erlaubte Elementnamen, vorgeschriebene Reihenfolge, Pflichtfelder/Kardinalitäten, Element vs. Attribut korrekt verwendet, Datentypen).
 - **Grenze der Schemavalidierung (XSD):** Sie prüft nur die **Struktur** und Datentypen. **Logische/fachliche Fehler** (z. B. Netto-Summe aus Bruttowerten gebildet) findet sie nicht – dafür braucht es **Unit-Tests** und fachliche Prüfregeln.
 
 ---
@@ -164,7 +166,7 @@ Ein **cyber-physisches System (CPS)** verbindet Software mit der physischen Welt
 | **Aktor** | setzt ein Steuersignal in eine physische Wirkung um | Magnetventil der Bewässerung |
 | **Kommunikation** | überträgt Messwerte und Befehle | LoRaWAN, MQTT, REST |
 
-**Besondere Anforderungen:** Echtzeitfähigkeit, geringer Energiebedarf, Ausfallsicherheit (sicherer Zustand bei Verbindungsverlust, z. B. Ventil schließt), Schutz vor Manipulation (Authentizität und Integrität der Befehle), Updates aus der Ferne.
+**Besondere Anforderungen:** Echtzeitfähigkeit, geringer Energiebedarf, Ausfallsicherheit (sicherer Zustand bei Verbindungsverlust, z. B. Ventil schließt), Schutz vor Manipulation (Authentizität und Integrität der Befehle), Updates aus der Ferne. Im industriellen Umfeld (**CPPS / IIoT / Smart Factory**) lösen vernetzte CPS die klassische, streng hierarchische **Automatisierungspyramide** (**ERP → MES → SCADA → Steuerung/SPS mit Feldbus → Feldebene**) zugunsten direkter horizontaler und vertikaler Kommunikation auf.
 
 ---
 

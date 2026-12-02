@@ -7,7 +7,7 @@ dauer: 90
 status: neu
 sicherheit: 0
 zuletzt:
-berufsschule: LF5 (Software zur Verwaltung von Daten anpassen) – Grundlagen
+berufsschule: SuD · LF5 (Grundlagen) · LF8 LS8.2 (Begriffsklärung DB, Data Dictionary, DBMS-Anforderungen)
 tags:
   - ap1/modul
   - ap1/software
@@ -21,7 +21,7 @@ tags:
 > **Bereich:** [[Übersicht Software]]
 > **Dauer:** ca. 90 min · **Prüfungsrelevanz:** ★★☆ – ER-Modell lesen/ergänzen, Kardinalitäten bestimmen, Tabellen mit Schlüsseln ableiten
 > **Voraussetzungen:** [[S2 Programmierung – Grundlagen]] (Datentypen)
-> **Berufsschule:** Lernfeld 5 – im 1. Lehrjahr meist nur angerissen, in der AP1 aber als Modellierungsaufgabe möglich
+> **Berufsschule:** SuD LF5 (Grundlagen) · LF8 LS8.2 (DB, Data Dictionary, DBMS-Anforderungen)
 
 ## Lernziele
 - [ ] Ich kann erklären, wozu ein Datenbankmanagementsystem dient und welche Aufgaben es übernimmt.
@@ -36,18 +36,19 @@ Ein Handwerksbetrieb verwaltet Kunden, Aufträge und Material in einer riesigen 
 ---
 
 ## 1. Datenbank und DBMS
-- **Datenbank (DB):** strukturierte Sammlung zusammengehöriger Daten.
-- **Datenbankmanagementsystem (DBMS):** Software, die die Datenbank verwaltet – z. B. MariaDB/MySQL, PostgreSQL, Microsoft SQL Server, SQLite.
-- **Datenbanksystem (DBS)** = Datenbank + DBMS.
+- **Datenbank (DB):** strukturierte, logisch zusammengehörige Sammlung elektronisch gespeicherter Daten.
+- **Data Dictionary (DD):** enthält die **Metadaten** (das Datenbankschema) – beschreibt die *Struktur* der Daten (Tabellen, Spalten, Datentypen, Schlüssel, Beziehungen), **nicht** die Inhalte selbst.
+- **Datenbankmanagementsystem (DBMS):** zentrale Zugriffsschicht zwischen Benutzer/Programm und Daten (kein Direktzugriff auf die Dateien!) – z. B. MariaDB/MySQL, PostgreSQL, Microsoft SQL Server, SQLite.
+- **Datenbanksystem (DBS)** = Datenbank + DBMS (inkl. Data Dictionary).
 
-| Aufgabe des DBMS | Bedeutung |
+| Aufgabe / Anforderung an ein DBMS | Bedeutung |
 |---|---|
-| **Datenintegrität** | Regeln prüfen: Datentypen, Pflichtfelder, eindeutige Schlüssel, gültige Verweise (referenzielle Integrität) |
-| **Mehrbenutzerbetrieb** | viele greifen gleichzeitig zu, ohne sich gegenseitig Daten zu überschreiben (Sperren, **Transaktionen**) |
-| **Zugriffsschutz** | Benutzer und Rechte (wer darf lesen, ändern, löschen?) |
-| **Datensicherheit** | Protokoll (Log), Backup und Wiederherstellung nach Absturz |
-| **Abfragesprache** | Daten suchen, einfügen, ändern, löschen (SQL – Stoff der AP2) |
-| **Datenunabhängigkeit** | Programme müssen nicht wissen, wie die Daten auf der Platte liegen |
+| **Zuverlässigkeit & Datenintegrität** | Regeln prüfen (Datentypen, Pflichtfelder, eindeutige Schlüssel, referenzielle Integrität); Wiederanlauf nach Absturz über den **Recovery-Manager** (Log, Backup) |
+| **Mehrbenutzerbetrieb** | viele greifen gleichzeitig zu, ohne sich Daten zu überschreiben – Koordination über den **Transaktionsmanager** (Sperren, **Transaktionen**) |
+| **Zugriffsschutz (Datensicherheit)** | Benutzer, Rollen und Rechte (wer darf lesen, ändern, löschen?) |
+| **Komfortable Abfragesprache** | Ad-hoc-Zugriff ohne Programmierung (SQL – Stoff der AP2) |
+| **Datenunabhängigkeit** | Programme und Speicherstruktur sind entkoppelt (einheitliche Beschreibung im Datenbankschema / DD) |
+| **Integrierte, große Datenbank** | redundanzarme Speicherung auch für Millionen Datensätze auf persistentem Speicher; **Sichten (Views)** stellen Programmen gezielt Teilmengen bereit |
 
 **Transaktion:** eine Folge von Änderungen, die **ganz oder gar nicht** ausgeführt wird (Beispiel Überweisung: Abbuchung und Gutschrift gehören zusammen). Eigenschaften: **ACID** – Atomarität, Konsistenz, Isolation, Dauerhaftigkeit.
 

@@ -15,6 +15,7 @@ Kurzdefinitionen mit Link zum ausführlichen Modul. Tipp: `Strg+F` zum Suchen.
 | **APIPA**                  | 169.254.x.x – selbst vergebene Adresse ohne DHCP                                                           | [[N2 IPv4 und Subnetting\|N2]]                       |
 | **APT**                    | gezielter, langandauernder, getarnter Angriff                                                              | [[I5 Bedrohungen und Schutzmaßnahmen\|I5]]           |
 | **ARP**                    | ermittelt zur IP-Adresse die MAC-Adresse im LAN                                                            | [[N4 Netzwerkdienste und Protokolle\|N4]]            |
+| **Automatisierungspyramide** | klassische Hierarchie: ERP → MES → SCADA → Steuerung (SPS) → Feldebene (Sensoren/Aktoren)                  | [[S9 KI und Unternehmenssoftware\|S9]]               |
 | **AVV**                    | Auftragsverarbeitungsvertrag (Art. 28 DSGVO)                                                               | [[I2 Datenschutz\|I2]]                               |
 | **Benchmark**              | Leistungsvergleich unter gleichen Testbedingungen                                                          | [[H2 Massenspeicher und Schnittstellen\|H2]]         |
 | **Bezugspreis**            | Einkaufspreis nach Rabatt, Skonto und Bezugskosten                                                         | [[W1 Beschaffung und Kalkulation\|W1]]               |
@@ -33,6 +34,8 @@ Kurzdefinitionen mit Link zum ausführlichen Modul. Tipp: `Strg+F` zum Suchen.
 | **Copyleft**               | Weitergabe von Änderungen unter gleicher Lizenz (GPL)                                                      | [[S6 Software beschaffen und lizenzieren\|S6]]       |
 | **Corporate Identity**     | einheitliche Identität in Verhalten, Kommunikation, Erscheinungsbild                                       | [[P4 Kommunikation und Kundenberatung\|P4]]          |
 | **cos φ**                  | Leistungsfaktor, P = S × cos φ                                                                             | [[H5 Elektrotechnik, USV und Energie\|H5]]           |
+| **CPS**                    | cyber-physisches System: vernetzter Regelkreis aus Sensorik, Prozessor/Kommunikation und Aktorik           | [[S9 KI und Unternehmenssoftware\|S9]]               |
+| **Data Dictionary (DD)**   | Metadatenspeicher eines DBS: beschreibt Struktur/Schema der Datenbank, nicht die Inhalte                   | [[S7 Datenbanken\|S7]]                               |
 | **dBm**                    | Pegel bezogen auf 1 mW                                                                                     | [[N5 Verkabelung und Netzwerkkomponenten\|N5]]       |
 | **DDoS**                   | Überlastungsangriff von vielen Rechnern                                                                    | [[I5 Bedrohungen und Schutzmaßnahmen\|I5]]           |
 | **DHCP**                   | automatische IP-Vergabe (DORA)                                                                             | [[N4 Netzwerkdienste und Protokolle\|N4]]            |
@@ -86,6 +89,7 @@ Kurzdefinitionen mit Link zum ausführlichen Modul. Tipp: `Strg+F` zum Suchen.
 | **Phishing**               | gefälschte Nachrichten zum Datendiebstahl                                                                  | [[I5 Bedrohungen und Schutzmaßnahmen\|I5]]           |
 | **PoE**                    | Stromversorgung über Netzwerkkabel                                                                         | [[N5 Verkabelung und Netzwerkkomponenten\|N5]]       |
 | **Problem**                | Ursache hinter Incidents                                                                                   | [[P3 IT-Service, Support und Qualität\|P3]]          |
+| **Project Canvas**         | kompakte Projektplanung auf einer Seite (Ziel, Rahmen, Meilensteine, Team, Stakeholder, Risiken)           | [[P1 Projektmanagement und Vorgehensmodelle\|P1]]    |
 | **Pseudonymisierung**      | Personenbezug nur mit Zusatzwissen herstellbar                                                             | [[I2 Datenschutz\|I2]]                               |
 | **RADIUS**                 | Authentifizierungsserver (z. B. WPA-Enterprise)                                                            | [[N6 WLAN\|N6]]                                      |
 | **Ransomware**             | verschlüsselt Daten und erpresst Lösegeld                                                                  | [[I5 Bedrohungen und Schutzmaßnahmen\|I5]]           |
@@ -99,7 +103,7 @@ Kurzdefinitionen mit Link zum ausführlichen Modul. Tipp: `Strg+F` zum Suchen.
 | **Skonto**                 | Nachlass bei Zahlung innerhalb einer Frist                                                                 | [[W1 Beschaffung und Kalkulation\|W1]]               |
 | **SLA**                    | Service Level Agreement                                                                                    | [[P3 IT-Service, Support und Qualität\|P3]]          |
 | **SLAAC**                  | IPv6-Autokonfiguration über Router Advertisement                                                           | [[N3 IPv6\|N3]]                                      |
-| **SMART**                  | Zielformulierung: spezifisch, messbar, attraktiv, realistisch, terminiert                                  | [[P1 Projektmanagement und Vorgehensmodelle\|P1]]    |
+| **SMART+**                 | Zielformulierung: spezifisch, messbar, attraktiv/akzeptiert, realistisch, terminiert + **lösungsneutral**  | [[P1 Projektmanagement und Vorgehensmodelle\|P1]]    |
 | **SOP**                    | Standard Operating Procedure – dokumentierte Arbeitsanweisung                                              | [[P3 IT-Service, Support und Qualität\|P3]]          |
 | **Spiralmodell**           | Umläufe mit Risikoanalyse in jedem Zyklus                                                                  | [[P1 Projektmanagement und Vorgehensmodelle\|P1]]    |
 | **Subnetting**             | Aufteilung eines Netzes in Teilnetze                                                                       | [[N2 IPv4 und Subnetting\|N2]]                       |

@@ -11,9 +11,11 @@ tags: [ap1/kartenquelle]
 
 Welche Merkmale kennzeichnen ein Projekt?::Einmalig, zeitlich begrenzt, klares Ziel, begrenzte Ressourcen, eigene Projektorganisation
 Welche drei Größen bilden das magische Dreieck des Projektmanagements?::Leistung/Qualität, Zeit, Kosten – verändert man eine, wirkt sich das auf die anderen aus
-Wofür steht SMART bei der Zielformulierung?::Spezifisch, messbar, attraktiv/akzeptiert, realistisch, terminiert
-Wer erstellt das Lastenheft und was steht darin?::Der Auftraggeber – WAS soll erreicht werden und WOFÜR
-Wer erstellt das Pflichtenheft und was steht darin?::Der Auftragnehmer – WIE und WOMIT die Anforderungen umgesetzt werden
+Wofür steht SMART+ bei der Zielformulierung?::Spezifisch, messbar, attraktiv/akzeptiert/ausführbar, realistisch, terminiert + lösungsneutral
+Wer erstellt das Lastenheft und was steht darin?::Der Auftraggeber – WAS soll erreicht werden und WOFÜR (Muss-, Wunsch- und Abgrenzungskriterien)
+Wer erstellt das Pflichtenheft und was steht darin?::Der Auftragnehmer – WIE und WOMIT die Anforderungen umgesetzt werden (nach Freigabe Vertragsgrundlage für die Abnahme)
+Was unterscheidet das Vier-Phasen-Modell vom Wasserfallmodell?::Vier-Phasen-Modell: Projektphasenmodell zur Projektsteuerung (Go/No-Go-Meilensteine) · Wasserfallmodell: Vorgehensmodell zur Produkterstellung (läuft innerhalb der Realisierungsphase)
+Was ist ein Project Canvas?::Eine einseitige Projektübersicht mit Ziel, Rahmen/Abgrenzung, Meilensteinen, Team, Stakeholdern, Ressourcen und Risiken
 Welche Phasen durchläuft ein klassisches Projekt?::Initialisierung, Definition, Planung, Durchführung, Abschluss
 Welche Schritte hat die vollständige Handlung?::Informieren, Planen, Entscheiden, Ausführen, Kontrollieren, Bewerten
 Was ist ein Projektstrukturplan (PSP)?::Die hierarchische Zerlegung des Projekts in Teilaufgaben und Arbeitspakete

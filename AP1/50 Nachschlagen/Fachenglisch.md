@@ -71,7 +71,24 @@ In der Prüfung können **englische Texte** vorkommen: ein Auszug aus einem Date
 | scope | Umfang (des Projekts) |
 | to schedule / postpone | terminieren / verschieben |
 | please find attached | im Anhang finden Sie |
-| kind regards | mit freundlichen Grüßen |
+| kind regards / yours sincerely | mit freundlichen Grüßen |
+
+## Business-E-Mail, Telefon und Unternehmen
+| Englisch | Deutsch |
+|---|---|
+| subject line / salutation | Betreffzeile / Anrede (*Dear Ms …*, *Dear Sir or Madam*) |
+| opening / closing sentence | Einleitungssatz (im Englischen groß begonnen!) / Schlusssatz |
+| complimentary close | Grußformel (im Englischen mit Komma danach) |
+| with reference to your email … | Bezugnehmend auf Ihre E-Mail … |
+| do not hesitate to contact me | zögern Sie nicht, mich zu kontaktieren |
+| to put through / hold the line | durchstellen / bitte bleiben Sie dran |
+| extension / line is engaged (busy) | Durchwahl / Anschluss ist besetzt |
+| cold call / warm call | Kaltakquise / Warmakquise |
+| managing director (BE) / CEO | Geschäftsführer:in / Vorstandsvorsitzende:r |
+| works council / human resources (HR) | Betriebsrat / Personalabteilung |
+| purchasing / sales / R&D | Einkauf / Vertrieb / Forschung und Entwicklung |
+| subsidiary / parent company | Tochtergesellschaft / Muttergesellschaft |
+| apprenticeship / work placement (internship) | Berufsausbildung / Praktikum |
 
 ## Typische Formulierungen in Datenblättern und Anleitungen
 | Englisch | Bedeutung |

@@ -43,8 +43,8 @@ tags:
 |---|---|---|
 | erstellt von | **Auftraggeber** | **Auftragnehmer** |
 | beschreibt | **WAS** und **WOFÜR** – Anforderungen aus Kundensicht | **WIE** und **WOMIT** – konkrete technische Umsetzung |
-| Norm | DIN 69901-5 | DIN 69901-5 |
-| Rolle | Grundlage für Angebote | Grundlage für Umsetzung, Test und **Abnahme** |
+| Norm | DIN 69901-5 / VDI/VDE 3694 | DIN 69901-5 / VDI/VDE 3694 |
+| Rolle | Grundlage für Angebote (Muss-/Wunsch-/Abgrenzungskriterien) | nach Freigabe **verbindliche Vertragsgrundlage** für Umsetzung, Test und **Abnahme** |
 
 **Anforderungen erheben:** Interviews, Workshops, Fragebögen, Beobachtung, Dokumentenanalyse, Prototypen, Analyse des Ist-Prozesses.
 **Gute Anforderungen** sind eindeutig, vollständig, konsistent, **prüfbar** (messbar), realisierbar und priorisiert (z. B. MoSCoW: Must, Should, Could, Won't).

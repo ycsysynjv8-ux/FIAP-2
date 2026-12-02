@@ -96,6 +96,7 @@ Wie wird Prokura wirksam erteilt?::Ausdrücklich durch den Kaufmann, Eintragung 
 Unterschied Einlinien- und Mehrliniensystem?::Einlinie: ein Vorgesetzter je Stelle · Mehrlinie: mehrere fachliche Vorgesetzte
 Was ist eine Stabsstelle?::Beratende Stelle ohne Weisungsbefugnis (z. B. Datenschutz)
 Was ist eine Matrixorganisation?::Zwei Weisungslinien kreuzen sich (z. B. Funktion und Projekt/Produkt)
+Was unterscheidet lmi- und lmn-Prozesse in der Prozesskostenrechnung?::lmi (leistungsmengeninduziert): mengenabhängig · lmn (leistungsmengenneutral): mengenunabhängig, wird per Umlagesatz auf die lmi-Prozesse verteilt
 
 ## WISO-6 Markt, Wirtschaft und Nachhaltigkeit
 

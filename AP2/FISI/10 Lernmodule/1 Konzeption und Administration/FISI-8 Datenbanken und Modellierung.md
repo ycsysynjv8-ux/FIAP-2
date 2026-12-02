@@ -42,7 +42,7 @@ tags:
 
 ## 1. Relationale Datenbanken
 
-Eine **Tabelle (Relation)** besteht aus **Zeilen (Datensätzen/Tupeln)** und **Spalten (Attributen)**.
+Eine **Tabelle (Relation)** besteht aus **Zeilen (Datensätzen/Tupeln)** und **Spalten (Attributen)**. Das **Data Dictionary (DD)** speichert dazu die **Metadaten** (Datenbankschema: Struktur, Datentypen, Schlüssel, Beziehungen) – alle Zugriffe laufen über das **DBMS**, nie direkt auf die Dateien.
 - **Primärschlüssel (PK):** identifiziert jede Zeile eindeutig, nie leer.
 - **Fremdschlüssel (FK):** verweist auf den Primärschlüssel einer anderen Tabelle und bildet so die Beziehung.
 - **Referenzielle Integrität:** Das DBMS stellt sicher, dass ein Fremdschlüssel nur auf **existierende** Datensätze zeigt – kein Auftrag für einen gelöschten Kunden. Verhindert inkonsistente Zustände (Einfüge-, Lösch- und Änderungsanomalien).
